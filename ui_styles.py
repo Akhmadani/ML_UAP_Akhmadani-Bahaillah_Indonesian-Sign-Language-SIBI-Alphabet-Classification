@@ -1986,6 +1986,92 @@ def inject_global_styles(is_home: bool = False) -> None:
             .ik-det-meta {{ white-space: normal; }}
         }}
 
+        /* ===== KARTU PIPELINE MACHINE LEARNING (ARSITEKTUR) ===== */
+        .ik-pipeline-card {{
+            background: var(--surface) !important;
+            border: 1px solid var(--line) !important;
+            border-radius: 14px !important;
+            padding: 26px 30px 30px 30px !important;
+            margin-bottom: 24px !important;
+            box-sizing: border-box !important;
+            box-shadow: 0 1px 3px rgba(16, 24, 28, 0.03) !important;
+        }}
+        .ik-pipeline-title {{
+            font-family: var(--font-display) !important;
+            font-size: 19px !important;
+            font-weight: 700 !important;
+            color: var(--ink) !important;
+            margin: 0 0 22px 0 !important;
+            line-height: 1.3 !important;
+        }}
+        .ik-pipeline-grid {{
+            display: grid !important;
+            grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+            gap: 24px !important;
+        }}
+        .ik-pipeline-step {{
+            position: relative !important;
+            display: flex !important;
+            flex-direction: column !important;
+            min-width: 0 !important;
+        }}
+        .ik-pipeline-step-header {{
+            display: flex !important;
+            justify-content: space-between !important;
+            align-items: center !important;
+            margin-bottom: 10px !important;
+        }}
+        .ik-pipeline-step-num {{
+            font-family: var(--font-sans) !important;
+            font-size: 13px !important;
+            font-weight: 700 !important;
+            color: var(--accent) !important;
+        }}
+        .ik-pipeline-arrow {{
+            color: #9BA9AE !important;
+            font-size: 15px !important;
+            font-weight: 500 !important;
+            line-height: 1 !important;
+            margin-right: 4px !important;
+        }}
+        .ik-pipeline-step-title {{
+            font-family: var(--font-display) !important;
+            font-size: 15.5px !important;
+            font-weight: 700 !important;
+            color: var(--ink) !important;
+            margin: 0 0 8px 0 !important;
+            line-height: 1.35 !important;
+            letter-spacing: -0.01em !important;
+        }}
+        .ik-pipeline-step-desc {{
+            font-family: var(--font-sans) !important;
+            font-size: 13.5px !important;
+            color: var(--ink-secondary) !important;
+            line-height: 1.58 !important;
+            margin: 0 !important;
+        }}
+        @media (max-width: 960px) {{
+            .ik-pipeline-grid {{
+                grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+                gap: 24px 20px !important;
+            }}
+            .ik-pipeline-arrow {{
+                display: none !important;
+            }}
+        }}
+        @media (max-width: 560px) {{
+            .ik-pipeline-card {{
+                padding: 20px 20px 22px 20px !important;
+            }}
+            .ik-pipeline-grid {{
+                grid-template-columns: 1fr !important;
+                gap: 20px !important;
+            }}
+            .ik-pipeline-arrow {{
+                display: none !important;
+            }}
+        }}
+
         /* ===== RESPONSIF DESKTOP: HERO SATU LAYAR PENUH ===== */
         @media (min-width: 961px) {{
             .ik-hero-band,
@@ -2258,7 +2344,7 @@ def render_home_fullbleed(meta: Optional[dict] = None) -> None:
                         <div class="ik-teal-lbl">MobileNetV2 + ResNet50</div>
                     </div>
                     <div class="ik-teal-item">
-                        <div class="ik-teal-val">~{round(ms['ens_lat'])} md</div>
+                        <div class="ik-teal-val">~{round(ms['ens_lat'])} ms</div>
                         <div class="ik-teal-lbl">Waktu inferensi per gambar di CPU</div>
                     </div>
                 </div>

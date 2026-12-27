@@ -2050,6 +2050,7 @@ def render_architecture(meta: dict) -> None:
     test_count = int(split_c.get("test", 792))
     num_classes = int(meta.get("num_classes", 24))
     per_class = total_img // num_classes if num_classes else 0
+    img_size = int(meta.get("img_size", 224))
 
     _page_header(
         "Arsitektur Sistem",
@@ -2057,45 +2058,55 @@ def render_architecture(meta: dict) -> None:
         "lengkap dengan rumus Soft Voting Ensemble dan pembagian dataset.",
     )
 
-    st.markdown("### Alur Pipeline Machine Learning")
-    p1, p2, p3, p4 = st.columns(4, gap="medium")
-    steps = [
-        (
-            "Tahap 01",
-            "Akuisisi & Pembersihan",
-            f"{format_id_int(total_img)} citra bersih dari {DEFAULT_DATASET_LABEL} dibagi merata ke {num_classes} huruf ({per_class} citra/kelas).",
-        ),
-        (
-            "Tahap 02",
-            "Prapemrosesan Citra",
-            f"Resize ke {meta.get('img_size', 224)}×{meta.get('img_size', 224)} px, normalisasi ImageNet, dan augmentasi ringan saat pelatihan.",
-        ),
-        (
-            "Tahap 03",
-            "Transfer Learning 2 Tahap",
-            "Melatih MobileNetV2 & ResNet50: pembekuan backbone di tahap awal lalu fine-tuning seluruh bobot akhir.",
-        ),
-        (
-            "Tahap 04",
-            "Soft Voting & FP16",
-            "Probabilitas softmax kedua model digabung terbobot dengan bobot terkompresi agar ringan dijalankan di CPU.",
-        ),
-    ]
-    for col, (idx, title, desc) in zip((p1, p2, p3, p4), steps):
-        with col:
-            render_html(
-                f"""
-                <div class="ik-card">
-                    <div style="font-family:var(--font-display);font-size:12.5px;font-weight:800;color:var(--accent);margin-bottom:8px;">
-                        {idx}
+    render_html(
+        f"""
+        <div class="ik-pipeline-card">
+            <h2 class="ik-pipeline-title">Alur Pipeline Machine Learning</h2>
+            <div class="ik-pipeline-grid">
+                <div class="ik-pipeline-step">
+                    <div class="ik-pipeline-step-header">
+                        <span class="ik-pipeline-step-num">Tahap 01</span>
+                        <span class="ik-pipeline-arrow" aria-hidden="true">→</span>
                     </div>
-                    <h3 class="ik-card-title" style="font-size:17px;">{html.escape(title)}</h3>
-                    <p class="ik-card-text" style="font-size:13.8px;">{html.escape(desc)}</p>
+                    <h3 class="ik-pipeline-step-title">Akuisisi &amp; Pembersihan</h3>
+                    <p class="ik-pipeline-step-desc">
+                        {format_id_int(total_img)} citra bersih dari {html.escape(DEFAULT_DATASET_LABEL)} dibagi merata ke {num_classes} huruf ({per_class} citra/kelas).
+                    </p>
                 </div>
-                """
-            )
+                <div class="ik-pipeline-step">
+                    <div class="ik-pipeline-step-header">
+                        <span class="ik-pipeline-step-num">Tahap 02</span>
+                        <span class="ik-pipeline-arrow" aria-hidden="true">→</span>
+                    </div>
+                    <h3 class="ik-pipeline-step-title">Prapemrosesan Citra</h3>
+                    <p class="ik-pipeline-step-desc">
+                        Resize ke {img_size}×{img_size} px, normalisasi ImageNet, dan augmentasi ringan saat pelatihan.
+                    </p>
+                </div>
+                <div class="ik-pipeline-step">
+                    <div class="ik-pipeline-step-header">
+                        <span class="ik-pipeline-step-num">Tahap 03</span>
+                        <span class="ik-pipeline-arrow" aria-hidden="true">→</span>
+                    </div>
+                    <h3 class="ik-pipeline-step-title">Transfer Learning 2 Tahap</h3>
+                    <p class="ik-pipeline-step-desc">
+                        Melatih MobileNetV2 &amp; ResNet50: pembekuan backbone di tahap awal lalu fine-tuning seluruh bobot akhir.
+                    </p>
+                </div>
+                <div class="ik-pipeline-step">
+                    <div class="ik-pipeline-step-header">
+                        <span class="ik-pipeline-step-num">Tahap 04</span>
+                    </div>
+                    <h3 class="ik-pipeline-step-title">Soft Voting &amp; FP16</h3>
+                    <p class="ik-pipeline-step-desc">
+                        Probabilitas softmax kedua model digabung terbobot dengan bobot terkompresi agar ringan dijalankan di CPU.
+                    </p>
+                </div>
+            </div>
+        </div>
+        """
+    )
 
-    st.write("")
     c_left, c_right = st.columns(2, gap="large")
     with c_left:
         st.markdown("### Skema Soft Voting Ensemble")
