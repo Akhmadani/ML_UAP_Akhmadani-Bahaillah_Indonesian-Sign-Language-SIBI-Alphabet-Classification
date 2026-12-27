@@ -2315,7 +2315,7 @@ def render_home_fullbleed(meta: Optional[dict] = None) -> None:
                             <p class="ik-hero-kicker">Sistem Isyarat Bahasa Indonesia</p>
                             <h1 class="ik-hero-title">Kenali alfabet SIBI<br class="ik-desk-br"> dengan cepat<br class="ik-desk-br"> dan mudah.</h1>
                             <p class="ik-hero-desc">
-                                IsyaratKu membantu siapa saja belajar, mendeteksi, dan memahami 24 huruf statis bahasa isyarat Indonesia langsung melalui kamera atau foto unggahan — dilengkapi peta fokus Grad-CAM dan kamus visual yang mudah diikuti.
+                                IsyaratKu membantu siapa saja belajar, mendeteksi, dan memahami 24 huruf statis bahasa isyarat Indonesia langsung melalui kamera atau foto unggahan. Dilengkapi peta fokus Grad-CAM dan kamus visual yang mudah diikuti.
                             </p>
                             <div class="ik-hero-actions">
                                 <a class="ik-btn-primary" href="?page=detect" target="_self">Mulai Deteksi Langsung {ICON_ARROW_RIGHT}</a>
@@ -2404,7 +2404,7 @@ def render_home_fullbleed(meta: Optional[dict] = None) -> None:
                         <p class="ik-hero-kicker" style="margin-bottom:10px;">Di balik pengenalan gambar</p>
                         <h2 class="ik-sec-title" style="font-size:clamp(26px,2.7vw,38px);">Dua arsitektur visi komputer yang saling melengkapi</h2>
                         <p class="ik-sec-sub" style="margin-top:16px;">
-                            IsyaratKu menggabungkan efisiensi <strong>MobileNetV2</strong> dengan kedalaman fitur <strong>ResNet50</strong> menggunakan metode <em>Soft Voting Ensemble</em>. Hasilnya mencapai akurasi <strong>{_fmt_pct(ms['ens_acc'], 2)}</strong> — melampaui performa masing-masing model tunggal sambil tetap ringan dijalankan pada CPU dengan bobot FP16.
+                            IsyaratKu menggabungkan efisiensi <strong>MobileNetV2</strong> dengan kedalaman fitur <strong>ResNet50</strong> menggunakan metode <em>Soft Voting Ensemble</em>. Hasilnya mencapai akurasi <strong>{_fmt_pct(ms['ens_acc'], 2)}</strong>, melampaui performa masing-masing model tunggal sambil tetap ringan dijalankan pada CPU dengan bobot FP16.
                         </p>
                         <div class="ik-showcase-links">
                             <a class="ik-inline-link" style="margin-top:0;" href="?page=evaluation" target="_self">Lihat laporan performa lengkap {ICON_ARROW_RIGHT}</a>
