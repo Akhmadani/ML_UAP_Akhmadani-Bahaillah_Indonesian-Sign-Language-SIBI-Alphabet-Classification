@@ -1,0 +1,38 @@
+[
+  {
+    "Model": "MobileNetV2",
+    "Test Accuracy": 0.9785,
+    "Macro Precision": 0.9792,
+    "Macro Recall": 0.9785,
+    "Macro F1": 0.9785,
+    "Weighted F1": 0.9785,
+    "Test Loss": 0.117,
+    "Inference (ms/img)": 201.398,
+    "Params": 2557976,
+    "Size (MB)": 10.48
+  },
+  {
+    "Model": "ResNet50",
+    "Test Accuracy": 0.9811,
+    "Macro Precision": 0.9818,
+    "Macro Recall": 0.9811,
+    "Macro F1": 0.9811,
+    "Weighted F1": 0.9811,
+    "Test Loss": 0.1032,
+    "Inference (ms/img)": 293.965,
+    "Params": 24038744,
+    "Size (MB)": 96.47
+  },
+  {
+    "Model": "Ensemble (Soft Voting 50:50)",
+    "Test Accuracy": 0.9861,
+    "Macro Precision": 0.9866,
+    "Macro Recall": 0.9861,
+    "Macro F1": 0.9861,
+    "Weighted F1": 0.9861,
+    "Test Loss": 0.1027,
+    "Inference (ms/img)": 495.363,
+    "Params": 26596720,
+    "Size (MB)": 106.95
+  }
+]

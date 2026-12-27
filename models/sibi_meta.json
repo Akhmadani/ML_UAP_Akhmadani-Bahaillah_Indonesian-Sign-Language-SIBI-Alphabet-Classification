@@ -1,0 +1,103 @@
+{
+  "project_title": "Indonesian Sign Language (SIBI) Alphabet Classification",
+  "dataset_info": {
+    "name": "Sistem Isyarat Bahasa Indonesia (SIBI) - Kaggle",
+    "source_url": "https://www.kaggle.com/datasets/alvinbintang/sibi-dataset",
+    "total_clean_images": 5280,
+    "split_counts": {
+      "train": 3696,
+      "val": 792,
+      "test": 792
+    },
+    "duplicate_removed": 0,
+    "cross_class_duplicates": 0,
+    "corrupt_removed": 0
+  },
+  "class_names": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y"
+  ],
+  "num_classes": 24,
+  "img_size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "head_hidden_dim": 256,
+  "best_single_model": "resnet50",
+  "models": {
+    "mobilenetv2": {
+      "weights_file": "mobilenetv2_sibi.pth",
+      "metrics": {
+        "Model": "MobileNetV2",
+        "Test Accuracy": 0.9785,
+        "Macro Precision": 0.9792,
+        "Macro Recall": 0.9785,
+        "Macro F1": 0.9785,
+        "Weighted F1": 0.9785,
+        "Test Loss": 0.117,
+        "Inference (ms/img)": 201.398,
+        "Params": 2557976,
+        "Size (MB)": 10.48
+      },
+      "gradcam_layer": "features[-1]"
+    },
+    "resnet50": {
+      "weights_file": "resnet50_sibi_fp16.pth",
+      "full_weights_file": "resnet50_sibi.pth",
+      "metrics": {
+        "Model": "ResNet50",
+        "Test Accuracy": 0.9811,
+        "Macro Precision": 0.9818,
+        "Macro Recall": 0.9811,
+        "Macro F1": 0.9811,
+        "Weighted F1": 0.9811,
+        "Test Loss": 0.1032,
+        "Inference (ms/img)": 293.965,
+        "Params": 24038744,
+        "Size (MB)": 96.47
+      },
+      "gradcam_layer": "layer4[-1]"
+    }
+  },
+  "ensemble_metrics": {
+    "Model": "Ensemble (Soft Voting 50:50)",
+    "Test Accuracy": 0.9861,
+    "Macro Precision": 0.9866,
+    "Macro Recall": 0.9861,
+    "Macro F1": 0.9861,
+    "Weighted F1": 0.9861,
+    "Test Loss": 0.1027,
+    "Inference (ms/img)": 495.363,
+    "Params": 26596720,
+    "Size (MB)": 106.95
+  }
+}

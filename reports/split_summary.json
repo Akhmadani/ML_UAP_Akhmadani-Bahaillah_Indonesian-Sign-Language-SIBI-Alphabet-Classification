@@ -1,0 +1,181 @@
+{
+  "classes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y"
+  ],
+  "split_summary": {
+    "A": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "B": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "C": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "D": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "E": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "F": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "G": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "H": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "I": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "K": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "L": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "M": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "N": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "O": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "P": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "Q": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "R": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "S": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "T": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "U": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "V": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "W": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "X": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    },
+    "Y": {
+      "train": 154,
+      "val": 33,
+      "test": 33,
+      "total": 220
+    }
+  },
+  "total_clean": 5280,
+  "total_train": 3696,
+  "total_val": 792,
+  "total_test": 792,
+  "duplicate_removed": 0,
+  "cross_class_duplicates": 0,
+  "corrupt_removed": 0
+}

@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PDM / tooling caches
+.pdm-python
+.pdm-build/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dataset lokal (terlalu besar untuk GitHub; cantumkan tautan Kaggle di README)
+dataset/
+*.zip
+
+# Model FP32 besar jika Streamlit Cloud hanya memakai versi FP16
+models/resnet50_sibi.pth
+
+# Dokumen lokal sementara / file PDF acak
+*.pdf
